@@ -1,3 +1,4 @@
+
 import joblib
 import pandas as pd
 
@@ -22,12 +23,8 @@ print("====================================")
 print(" BEST MODEL - ONION PRICE PREDICTION")
 print("====================================")
 
-print("Model: Gradient Boosting Regressor")
+print("Model:", type(model).__name__)
 print("Prediction Date: 15-01-2027")
-
-print(
-    "Predicted Modal Price: ₹",
-    round(predicted_price[0], 2)
-)
+print("Predicted Modal Price: ₹", round(predicted_price[0], 2))
 
 print("====================================")
