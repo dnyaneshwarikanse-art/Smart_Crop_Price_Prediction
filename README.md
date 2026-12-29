@@ -97,3 +97,14 @@ This project demonstrates how machine learning techniques can be used to analyze
 The graph below compares actual onion prices with predicted onion prices using the trained Random Forest model.
 
 ![Actual vs Predicted Onion Prices](reports/final_validation_graph.png)
+## Model Performance
+
+Best Model: Random Forest Regressor
+
+| Evaluation Metric | Result |
+|---|---:|
+| MAE | 181.83 |
+| RMSE | 354.89 |
+| R² Score | 0.8717 |
+
+The Random Forest model performed better than the Decision Tree and Gradient Boosting models on the test dataset.
