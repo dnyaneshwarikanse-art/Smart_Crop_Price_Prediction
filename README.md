@@ -91,3 +91,9 @@ Smart_Crop_Price_Prediction/
 ## 10. Conclusion
 
 This project demonstrates how machine learning techniques can be used to analyze historical onion prices and estimate modal prices. The Random Forest Regressor performed best among the three evaluated models. Further improvements can be made using chronological validation and additional market data.
+
+## Model Validation - Actual vs Predicted Prices
+
+The graph below compares actual onion prices with predicted onion prices using the trained Random Forest model.
+
+![Actual vs Predicted Onion Prices](reports/final_validation_graph.png)
