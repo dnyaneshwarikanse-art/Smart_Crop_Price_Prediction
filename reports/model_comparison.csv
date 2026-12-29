@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2_Score
+Decision Tree,209.05,458.1,0.7862
+Random Forest,181.83,354.89,0.8717
+Gradient Boosting,184.23,365.58,0.8639
